@@ -1,0 +1,9 @@
+{
+  "host": "localhost",
+  "port": 5432,
+  "user": "postgres",
+  "password": "ISI_PASSWORD_POSTGRES_KAMU",
+  "database": "bakehaus",
+  "port_aplikasi": 3000,
+  "perangkat_id": 1
+}
